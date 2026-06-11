@@ -1,0 +1,12 @@
+oromo-annotation-guidelines/
+├── README.md
+├── guidelines/
+│   ├── text_annotation_rules.md
+│   ├── audio_transcription_rules.md
+│   ├── image_tagging_rules.md
+│   └── pairwise_comparison_rubric.md
+├── examples/
+│   ├── correct_annotation_samples.json
+│   ├── common_errors.md
+│   └── edge_cases.md
+└── license.txt
